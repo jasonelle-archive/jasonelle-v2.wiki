@@ -1,5 +1,7 @@
 ### Docs
 
+[**Releases**](https://github.com/jasonelle/jasonelle/wiki/Releases)
+
 [**History**](https://github.com/jasonelle/jasonelle/wiki/History)
 
 [**Push Notifications**](https://github.com/jasonelle/jasonelle/wiki/Push-Notifications)
