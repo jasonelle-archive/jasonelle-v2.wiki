@@ -18,6 +18,10 @@ More details in the https://github.com/kasper/phoenix/wiki/Attaching-to-Web-Insp
 
 - You can also use a normal _iPhone_ if you have a developer license.
 
+Activate Safari Web Inspector
+
+https://developer.apple.com/library/archive/documentation/AppleApplications/Conceptual/Safari_Developer_Guide/GettingStarted/GettingStarted.html
+
 ## Android
 
 Android folks can follow https://developers.google.com/web/tools/chrome-devtools/remote-debugging?utm_campaign=2016q3&utm_medium=redirect&utm_source=dcc[Remote Debugging]
