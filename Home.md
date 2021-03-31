@@ -8,7 +8,7 @@ There are lots of examples available here
 
 - https://github.com/jasonelle-archive/docs/tree/develop/examples/jasonette/apps
 
-## Legacy Docs
+## Additional Docs
 
 These docs are valid for Jasonelle version `v1` and `v2`.
 
