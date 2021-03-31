@@ -13,3 +13,23 @@ There are lots of examples available here
 These docs are valid for Jasonelle version `v1` and `v2`.
 
 - https://jasonelle-archive.github.io/docs/legacy/
+
+## Embed your Website
+
+Using this quick json
+
+```json
+{
+    "$jason": {
+        "body": {
+            "background": {
+                "type": "html",
+                "url": "https://www.google.com",
+                "action": {
+                    "type": "$default"
+                }
+            }
+        }
+    }
+}
+```
