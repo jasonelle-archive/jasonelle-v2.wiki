@@ -15,3 +15,5 @@
 [**Push Notification with OneSignal**](https://github.com/jasonelle/jasonelle/wiki/Push-notifications-integration-with-OneSignal)
 
 [**Custom functions**](https://github.com/jasonelle/jasonelle/wiki/How-to-Execute-Custom-Functions-Inside-a-WebView)
+
+[**Splash Screen**](https://github.com/jasonelle/jasonelle/wiki/Splash-Screen-Website)
