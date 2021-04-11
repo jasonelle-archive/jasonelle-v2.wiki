@@ -25,6 +25,10 @@ Using this quick json
             "background": {
                 "type": "html",
                 "url": "https://www.google.com",
+                "style": {
+                    "background": "#ffffff",
+                    "progress" : "rgba(0,0,0,0)"
+                },
                 "action": {
                     "type": "$default"
                 }
