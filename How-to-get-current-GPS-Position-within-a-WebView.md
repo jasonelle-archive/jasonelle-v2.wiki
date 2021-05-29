@@ -1,7 +1,7 @@
 This is an example using the `$geo.get` action and `$agent` service.
 
-https://jasonelle-archive.github.io/docs/legacy/actions/#geo
-https://jasonelle-archive.github.io/docs/legacy/agents/
+- https://jasonelle-archive.github.io/docs/legacy/actions/#geo
+- https://jasonelle-archive.github.io/docs/legacy/agents/
 
 ### Example JSON
 ```json
