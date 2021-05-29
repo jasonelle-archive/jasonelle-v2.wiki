@@ -17,3 +17,5 @@
 [**Custom functions**](https://github.com/jasonelle/jasonelle/wiki/How-to-Execute-Custom-Functions-Inside-a-WebView)
 
 [**Splash Screen**](https://github.com/jasonelle/jasonelle/wiki/Splash-Screen-Website)
+
+[**Get GPS within WebView**](https://github.com/jasonelle/jasonelle/wiki/How-to-get-current-GPS-Position-within-a-WebView)
