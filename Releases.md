@@ -1,10 +1,13 @@
 # 📅 [Releases](https://github.com/jasonelle/jasonelle/releases)
 
-Releases are made once a year in _November_ or _December_. Each release strive
+Each release strive
 to only bring bug fixes, new features and maintain backwards compatibility. So an app made
 with _Jasonette 1_ can be executed successfully with _Jasonette 100_ in the future.
 
-A release candidate may be released in _June_.
+## v2.1 Development
+
+- Android: JDK 12 and Gradle 5.6.2. https://github.com/jasonelle/jasonette-android
+- iOS: iOS 13+. https://github.com/jasonelle/jasonette-ios
 
 ## v2.0 November 2019
 
