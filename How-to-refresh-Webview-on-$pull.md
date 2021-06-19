@@ -6,6 +6,10 @@ A simple website that shows the current timestamp. Put this file inside the `fil
 
 ```html
 <html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
 <body>
     Refreshed at: <span id="time"></span>
     <script type="text/javascript">
@@ -16,6 +20,8 @@ A simple website that shows the current timestamp. Put this file inside the `fil
 ```
 
 ### app.json
+
+Note the addition of an empty `sections`. Without it the `$pull` will not trigger properly.
 
 ```json
 {
@@ -34,17 +40,19 @@ A simple website that shows the current timestamp. Put this file inside the `fil
             }
         },
         "body": {
+            "sections": [{"items": [{}]}],
             "background": {
                 "type": "html",
                 "url": "file://web.html",
                 "action": {
-                    "trigger": "$default"
+                      "type": "$default"
                 },
                 "style": {
-                    "progress": "rgba(0,0,0,0)"
+                    "height": "100%"
                 }
             }
         }
     }
 }
+
 ```
