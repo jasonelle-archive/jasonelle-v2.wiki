@@ -46,9 +46,6 @@ Note the addition of an empty `sections`. Without it the `$pull` will not trigge
                 "url": "file://web.html",
                 "action": {
                       "type": "$default"
-                },
-                "style": {
-                    "height": "100%"
                 }
             }
         }
