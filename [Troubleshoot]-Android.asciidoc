@@ -1,0 +1,17 @@
+Common Solutions for Android.
+
+## Jasonette v2.x
+
+### JDK Fix
+Thanks to https://t.me/jasonelle/6172[@elovenko and @Konstantin_Odessit]
+
+image:https://user-images.githubusercontent.com/292738/123187237-c2cf0800-d467-11eb-8671-9ac53b077abd.jpeg[]
+
+We've found a solution! 
+Suggested by @Konstantin_Odessit and his team, thanks again! 
+
+The problem is the path to the JDK, which is set automatically 
+By default, it refers to the wrong address
+Need to shorten the path (see screenshot) and press OK
+This is in Project Structure
+
