@@ -10,6 +10,10 @@
 
 [**Debugging**](https://github.com/jasonelle/jasonelle/wiki/JavaScript-Debugging)
 
+### Troubleshoot
+
+[**Android**](https://github.com/jasonelle/jasonelle/wiki/%5BTroubleshoot%5D-Android)
+
 ### Snippets
 
 [**Push Notification with OneSignal**](https://github.com/jasonelle/jasonelle/wiki/Push-notifications-integration-with-OneSignal)
