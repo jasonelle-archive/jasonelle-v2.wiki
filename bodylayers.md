@@ -1,4 +1,4 @@
-This page updates the page:  https://jasonelle-archive.github.io/docs/legacy/document/#bodylayers
+This page updates the page: https://jasonelle-archive.github.io/docs/legacy/document/#bodylayers
 ...
 
 Currently layers support two types of components:
@@ -6,6 +6,12 @@ Currently layers support two types of components:
 *   label
 *   image
 *   button
+
+■ type:label
+see the page https://jasonelle-archive.github.io/docs/legacy/document/#bodylayers
+
+■ type:image
+see the page https://jasonelle-archive.github.io/docs/legacy/document/#bodylayers
 
 ■ type:button
 ------------
