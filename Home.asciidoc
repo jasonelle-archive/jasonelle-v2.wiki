@@ -35,9 +35,10 @@ There are lots of examples available here
 
 - https://github.com/jasonelle-archive/docs/tree/develop/examples/jasonette/apps
 
-## Additional Docs
+## Additional Official Docs
 
 These docs are valid for Jasonelle version `v1` and `v2`.
+They are _"legacy"_ only because they are not maintained. But they contain lots of useful information.
 
 - https://jasonelle-archive.github.io/docs/legacy/
 
