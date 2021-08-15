@@ -10,6 +10,10 @@
 
 [**Debugging**](https://github.com/jasonelle/jasonelle/wiki/JavaScript-Debugging)
 
+### Configuration
+
+[**Launch Screen**](https://github.com/jasonelle/jasonelle/wiki/Launch-Screen)
+
 ### Troubleshoot
 
 [**Android**](https://github.com/jasonelle/jasonelle/wiki/%5BTroubleshoot%5D-Android)
