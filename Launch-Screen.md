@@ -34,4 +34,4 @@ See `res/values/colors.xml` too for changing the background color.
     <color name="colorLaunchScreen">#FFFFFF</color>
 ```
 
-
+- Reference: https://medium.com/android-news/launch-screen-in-android-the-right-way-aca7e8c31f52
