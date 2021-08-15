@@ -1,5 +1,5 @@
-In Many Apps there an Image that shows before everything else.
-You can easily configure it in Jasonette.
+In many apps there is an image that shows before everything else.
+You can easily configure it in _Jasonette_.
 
 ## iOS
 
