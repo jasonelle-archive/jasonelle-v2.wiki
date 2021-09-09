@@ -166,7 +166,7 @@ This file will be loaded in the background as a splash screen.
 *splash.json*
 
 This file is the root view of the app. So it shows the splash html file.
-It will make a request to the website to preloadit, when ready it will trigger the `loaded` action to show the `app.json`
+It will make a request to the website to preload it, when ready it will trigger the `loaded` action to show the `app.json`
 
 ```json
 {
