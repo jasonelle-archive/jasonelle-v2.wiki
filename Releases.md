@@ -4,10 +4,15 @@ Each release strive
 to only bring bug fixes, new features and maintain backwards compatibility. So an app made
 with _Jasonette 1_ can be executed successfully with _Jasonette 100_ in the future.
 
-## v2.1 Development
+## v2.2 Development
 
-- Android: JDK 12 and Gradle 5.6.2. https://github.com/jasonelle/jasonette-android
-- iOS: iOS 13+. https://github.com/jasonelle/jasonette-ios
+- Android: https://github.com/jasonelle/jasonette-android
+- iOS: https://github.com/jasonelle/jasonette-ios
+
+## v2.1 September 2021
+
+- Android: JDK 12 and Gradle 5.6.2. https://github.com/jasonelle/jasonette-android/releases/tag/v2.1.0
+- iOS: iOS 13+. https://github.com/jasonelle/jasonette-ios/releases/tag/v2.1
 
 ## v2.0 November 2019
 
