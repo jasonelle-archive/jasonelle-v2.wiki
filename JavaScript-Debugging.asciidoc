@@ -1,10 +1,10 @@
-If you need to debug _JavaScript_ files in iOS you can use _Safari_ and _iOS Simulator_. (Usually when using a $webcontainer).
+If you need to debug _JavaScript_ files in iOS you can use _Safari_ and _iOS Simulator (or real device, e.g. iPad)_. (Usually when using a $webcontainer).
 
 First activate https://support.apple.com/en-US/guide/safari/sfri20948/mac[Safari Developer Menu].
 
 image:https://raw.githubusercontent.com/kasper/phoenix/master/assets/safari-advanced-preferences.png[]
 
-Then open _Xcode_ and *run* your _Jasonette_ project with a Simulator.
+Then open _Xcode_ and *run* your _Jasonette_ project with a Simulator (or the real device).
 
 Finally select your _Simulator_ inside _Safari's Debug Menu_ .
 
@@ -15,8 +15,6 @@ More details in the https://github.com/kasper/phoenix/wiki/Attaching-to-Web-Insp
 ## Troubleshoot
 
 - If the simulator does not appear. Try closing _Safari_ and restart the simulator. The simulator must be open before _Safari_.
-
-- You can also use a normal _iPhone_ if you have a developer license.
 
 Activate Safari Web Inspector
 
