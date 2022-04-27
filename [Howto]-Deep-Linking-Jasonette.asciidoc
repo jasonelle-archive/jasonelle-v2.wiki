@@ -1,0 +1,36 @@
+
+## HTML
+Create a file named `index.html` and serve it from a location that the app can access.
+For example we will use a simulator and access from http://localhost:8000 using `python3 -m http.server`
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jasonette Deep Link Example</title>
+  </head>
+  <body>
+    <ul>
+      <li> <a href="jason://href?url=https://raw.githubusercontent.com/Jasonette/Instagram-UI-example/master/home.json&view=jason&transition=modal"><button>Instagram</button></a></li>
+      <li> <a href="jason://href?url=https://raw.githubusercontent.com/Jasonette/Twitter-UI-example/master/home.json&view=jason&transition=modal"><button>Twitter</button></a></li>
+    </ul>
+  </body>
+</html>
+```
+
+This html contains two links. One is the _Instagram_ clone example and the other is _Twitter_ clone example from _Jasonpedia_.
+
+As you can see the link contains the following components:
+
+- `jason://`: The url to indicate the operating system that this will be opened with Jasonette app. You must configure your own url scheme following the https://developer.apple.com/documentation/xcode/defining-a-custom-url-scheme-for-your-app instructions.
+
+image:https://user-images.githubusercontent.com/292738/165413462-187c30f0-b4af-4687-acec-7f01c595ae25.png[]
+
+- `href?`: This will indicate Jasonette that this is an `href` action that should be triggered. The other option is `oauth`.
+
+The params would be the same as the normal `$href` action (https://jasonelle-archive.github.io/docs/legacy/actions/#href) 
+
+- `url`: Which url to open.
+- `view`: Which view type is. `web`, `app`,  `jason` (default).
+- `transition`: Which transition to use. `modal`, `fullscreen`,  `push` (default)
