@@ -35,7 +35,7 @@ Also you must check that https://github.com/jasonelle/jasonette-ios/blob/develop
                     "type": "$agent.request",
                     "options": {
                         "id": "$webcontainer",
-                        "method": "(() => window.location.reload())",
+                        "method": "(() => { window.location.reload(); $agent.response(); })",
                         "params": []
                     }
                 }
