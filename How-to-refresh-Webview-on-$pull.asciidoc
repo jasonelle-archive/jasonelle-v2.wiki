@@ -21,7 +21,9 @@ A simple website that shows the current timestamp. Put this file inside the `fil
 
 ### app.json
 
-Note the addition of an empty `sections`. Without it the `$pull` will not trigger properly.
+Note the addition of an empty `sections` (`"sections": [{"items": [{}]}],`) . Without it the `$pull` will not trigger properly.
+Also you must check that https://github.com/jasonelle/jasonette-ios/blob/develop/xcode/Pods/SWTableViewCell/SWTableViewCell/PodFiles/SWTableViewCell.m#L94[`SWTableViewCell.m` line 94] contains the fix of `if (self.subviews.count > 0 ...` or it will crash. Update your pods :).
+
 
 ```json
 {
@@ -41,6 +43,9 @@ Note the addition of an empty `sections`. Without it the `$pull` will not trigge
         },
         "body": {
             "sections": [{"items": [{}]}],
+            "style": {
+                 "border": "rgba(0,0,0,0)"
+            },
             "background": {
                 "type": "html",
                 "url": "file://web.html",
