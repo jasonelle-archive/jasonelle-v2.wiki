@@ -58,3 +58,41 @@ Also you must check that https://github.com/jasonelle/jasonette-ios/blob/develop
 }
 
 ```
+
+On newer version of Jasonette iOS
+you can use the `pull` option
+to achieve the same
+
+```json
+{
+    "$jason": {
+        "head": {
+            "title": "Reload webpage on pull",
+            "actions": {
+                "$pull": {
+                    "type": "$agent.request",
+                    "options": {
+                        "id": "$webcontainer",
+                        "method": "(() => window.location.reload())",
+                        "params": []
+                    }
+                }
+            }
+        },
+        "body": {
+            "style": {
+                 "border": "rgba(0,0,0,0)"
+            },
+            "background": {
+                "type": "html",
+                "url": "file://web.html",
+                "options": {
+                   "pull": true
+                },
+                "action": {
+                      "type": "$default"
+                }
+            }
+        }
+    }
+}
